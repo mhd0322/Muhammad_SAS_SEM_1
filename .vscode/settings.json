@@ -1,0 +1,160 @@
+{
+  "workbench.colorTheme": "One Dark Pro",
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.colorCustomizations": {
+    "editor.background": "#121317",
+    "sideBar.background": "#0e0f12",
+    "activityBar.background": "#0e0f12",
+    "panel.background": "#121317",
+    "statusBar.background": "#0e0f12",
+    "tab.activeBackground": "#121317",
+    "editorGutter.background": "#121317"
+  },
+  "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', Consolas, monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 15,
+  "editor.lineHeight": 26,
+  "window.zoomLevel": 0,
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.renderLineHighlight": "all",
+  "editor.wordWrap": "on",
+  "editor.smoothScrolling": true,
+  "explorer.compactFolders": false,
+  "editor.minimap.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.autoSave": "afterDelay",
+  "files.trimTrailingWhitespace": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "powermode.enabled": true,
+  "powermode.presets": "particles",
+  "powermode.shake.enabled": false,
+  "powermode.combo.counterEnabled": "hide",
+  "powermode.explosion.size": 5,
+  "errorLens.enabled": true,
+  "errorLens.fontStyleItalic": true,
+  "livePreview.defaultPreviewMode": "externalBrowser",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.fontFamily": "'JetBrains Mono', monospace",
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "comment",
+        "settings": {
+          "fontStyle": "italic",
+          "foreground": "#5c6370"
+        }
+      },
+      {
+        "scope": "keyword",
+        "settings": {
+          "fontStyle": "italic",
+          "foreground": "#c678dd"
+        }
+      },
+      {
+        "scope": "storage",
+        "settings": {
+          "fontStyle": "italic",
+          "foreground": "#c678dd"
+        }
+      },
+      {
+        "scope": "entity.name.function",
+        "settings": {
+          "fontStyle": "bold",
+          "foreground": "#61afef"
+        }
+      },
+      {
+        "scope": "entity.other.attribute-name",
+        "settings": {
+          "fontStyle": "italic",
+          "foreground": "#d19a66"
+        }
+      },
+      {
+        "scope": "string",
+        "settings": {
+          "foreground": "#98c379"
+        }
+      },
+      {
+        "scope": "variable",
+        "settings": {
+          "foreground": "#abb2bf"
+        }
+      }
+    ]
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.linkedEditing": true,
+  "cSpell.enabled": true,
+  "cSpell.language": "en,id",
+  "cSpell.words": ["Perulangan"],
+  "css.peekFromDefinition": true,
+  "eslint.enable": true,
+  "eslint.alwaysShowStatus": true,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "html",
+    "vue"
+  ],
+  "gitlens.currentLine.enabled": true,
+  "gitlens.hovers.currentLine.over": "line",
+  "importCost.largePackageColor": "#ff5555",
+  "importCost.smallPackageColor": "#98c379",
+  "css.enabledLanguages": [
+    "html",
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "editor.snippetSuggestions": "top",
+  "path-intellisense.autoSlashAfterDirectory": true,
+  "path-intellisense.showHiddenFiles": false,
+  "prettier.requireConfig": false,
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "es5",
+  "prettier.tabWidth": 2,
+  "prettier.semi": true,
+  "quokka.disableTelemetry": true,
+  "vscode-pets.petType": "cat",
+  "vscode-pets.petColor": "black",
+  "vscode-pets.position": "explorer",
+  "livePreview.openPreviewTarget": "External Browser",
+
+  /* ─── OPTIMALISASI DAN INTEGRASI CO-EXISTENCE EXTENSIONS ─── */
+  "tailwindCSS.classAttributes": ["class", "className", "ngClass"],
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.includeLanguages": {
+    "plaintext": "html",
+    "html": "html"
+  },
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "css.autocomplete": false,
+  "html.suggest.html5": true,
+  "tailwindCSS.hovers": true
+}
